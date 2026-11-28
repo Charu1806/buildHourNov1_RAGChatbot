@@ -2,7 +2,7 @@
   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
   "dimension": 384,
   "chunk_count": 318,
-  "chunk_set_hash": "d56adb33c7f2a1c11e98360c2a72e0bf7cbcb57803068890baf805369bce205a",
+  "chunk_set_hash": "bac6ad439b80bf3c4e3fa99e50e2776b7b0be4a142186e3e9f04597441dd750e",
   "chroma_collection": "hdfc_mf_facts",
-  "created_at": "2026-11-01T08:17:55Z"
+  "created_at": "2026-11-28T08:48:49Z"
 }

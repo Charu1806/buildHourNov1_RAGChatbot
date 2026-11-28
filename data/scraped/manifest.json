@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01T06:46:24Z",
+  "generated_at": "2026-11-28T08:48:10Z",
   "documents": [
     {
       "id": "hdfc-amc",
@@ -7,7 +7,7 @@
       "status": "ok",
       "source_type": "html",
       "path": "hdfc-amc.html",
-      "fetched_at": "2026-11-01",
+      "fetched_at": "2026-11-28",
       "reason": ""
     },
     {
@@ -16,7 +16,7 @@
       "status": "ok",
       "source_type": "html",
       "path": "hdfc-large-cap.html",
-      "fetched_at": "2026-11-01",
+      "fetched_at": "2026-11-28",
       "reason": ""
     },
     {
@@ -25,7 +25,7 @@
       "status": "ok",
       "source_type": "html",
       "path": "hdfc-flexi-cap.html",
-      "fetched_at": "2026-11-01",
+      "fetched_at": "2026-11-28",
       "reason": ""
     },
     {
@@ -34,7 +34,7 @@
       "status": "ok",
       "source_type": "html",
       "path": "hdfc-elss.html",
-      "fetched_at": "2026-11-01",
+      "fetched_at": "2026-11-28",
       "reason": ""
     },
     {
@@ -43,8 +43,17 @@
       "status": "ok",
       "source_type": "html",
       "path": "hdfc-mid-cap.html",
-      "fetched_at": "2026-11-01",
+      "fetched_at": "2026-11-28",
       "reason": ""
+    },
+    {
+      "id": "sebi-investor-education",
+      "url": "https://investor.sebi.gov.in/",
+      "status": "error",
+      "source_type": "",
+      "path": "",
+      "fetched_at": "",
+      "reason": "http-error"
     }
   ]
 }

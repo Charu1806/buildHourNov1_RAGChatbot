@@ -5,11 +5,11 @@
   "per_scheme": {
     "HDFC Mutual Fund": 74,
     "HDFC Large Cap Fund Direct Growth": 56,
-    "HDFC Flexi Cap Direct Plan Growth": 63,
-    "HDFC ELSS Tax Saver Fund Direct Plan Growth": 63,
+    "HDFC Flexi Cap Direct Plan Growth": 64,
+    "HDFC ELSS Tax Saver Fund Direct Plan Growth": 62,
     "HDFC Mid Cap Fund Direct Growth": 62
   },
   "min_tokens": 44,
-  "median_tokens": 164.0,
+  "median_tokens": 164.5,
   "max_tokens": 179
 }
